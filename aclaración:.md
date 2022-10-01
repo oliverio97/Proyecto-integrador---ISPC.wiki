@@ -1,0 +1,1 @@
+Me parece que cometimos un pequeño error al editar el documento IEEE 830 en otra plataforma (google docs) y subirlo casi finalizado. Deberíamos haberlo editado sobre esta plataforma, para dejar constancia de los compromisos realizados por los integrantes del equipo. Tenerlo en cuenta para futuras tareas!!! 
