@@ -1,1 +1,2 @@
 Welcome to the Proyecto-integrador---ISPC wiki!
+en esta sección encontrarán información específica del proyecto y un seguimiento de las acciones realizadas y aquellas se desean llevar a cabo para el desarrollo del proyecto.
