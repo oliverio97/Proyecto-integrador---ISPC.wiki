@@ -1,2 +1,0 @@
-Daily del 28/09/2022
-Durante la reunión se revisaron las tareas comprometidas por el equipo y se reorganizo la actividad de completar el documento IEEE 830 en base a la nueva información obtenida sobre el mismo. Se definen las tareas para completar el product backlog, y elaborar un boceto del mapa de la aplicación Psico Finder. También se especifican los limites de tiempo en las tareas y los compromisos que debe realizar cada integrante del equipo para finalizar el sprint 0 subiendo los documentos solicitados.
