@@ -9,7 +9,7 @@ En la reunión se organizaron las tareas para el sprint 01:
 
 Para ello cada integrante creara una Issue con una tarea (#TK) asignándola a la  milestone del sprint 1.
 
-## Weekly Scrum 12/10/2022 21:21:40
+## Weekly Scrum 12/10/2022 21:00 - 21:40
 
 En la reunion se pusieron en común los avances realizados por cada uno de los miembros en el marco del sprint 1. La reunion consistió en:
 
