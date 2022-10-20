@@ -1,6 +1,6 @@
-# Duración 19/10/2022-14/11/2022
+# Duración 19/10/2022 - 14/11/2022
 
-## Sprint retrospective meeting 19/10/2022 21:02-21:40
+## Sprint Retrospective Meeting 19/10/2022 21:02-21:40
 
 Tareas asignadas:
 
