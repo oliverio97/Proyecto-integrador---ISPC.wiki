@@ -12,7 +12,7 @@ Se resolvió dividir las tareas que hay que realizar para el sprint 2 de la sigu
 
 * Modelo de Casos de Uso: Juan
 
-* Sitio en WordPress: Maxi y Silvia
+* Sitio en WordPress: Maxi
 
 * Consultas Insert - Select - Update - JOIN: Aníbal
 
