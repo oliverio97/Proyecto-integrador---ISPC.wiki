@@ -1,19 +1,22 @@
 # Duración 19/10/2022 - 14/11/2022
 
-## Sprint Retrospective Meeting 19/10/2022 21:02-21:40
+## Sprint Retrospective Meeting 19/10/2022 21:00-21:20
 
-Tareas asignadas:
+Se reflexionó de manera grupal sobre el sprint 1 llegando a la conclusión de que, debido a la mala distribución de las tareas (issues), las mismas se concentraron en unos pocos miembros del grupo, con lo que no todos trabajaron lo mismo al final. Se propuso una mejor asignación de las tareas para el próximo sprint con el objetivo de lograr un trabajo más eficiente a partir de una mayor colaboración entre los integrantes del equipo. A su vez también se observó la dificultad que conlleva que varias personas estén trabajando al mismo tiempo en una misma rama, por lo que se resolvió que para el próximo sprint cada uno trabaje en su rama y una vez finalice su parte recién ahí lo suba a la rama develop. En ese punto un miembro del equipo se encargará de unir todo lo subido y asegurarse de que no haya errores para finalmente hacer el merge con la rama main. 
 
-°milestone 14/11/2022 sprint 02 Gastón, hacer el updeate y join.
+## Sprint Planning Meeting 19/10/2022 21:20-21:45
 
-°validacion del formulario tarea para Olverio
+Se resolvió dividir las tareas que hay que realizar para el sprint 2 de la siguiente forma:
 
-°Juan la parte del Cruel
+* Funcionalidad con JavaScript en formularios (validación): Oliverio y Adrián
+Gastón, hacer el updeate y join.
 
-°Que cada usuario haga su parte del javascript de su pagina.
+* Modelo de Casos de Uso: Juan
 
-°Hacer un sitio con WorldPress Maxi y Silvia.
+* Sitio en WordPress: Maxi y Silvia
 
-## Sprint Planning Meeting.
+* Consultas Insert - Select - Update - JOIN: Aníbal
 
-En la reunion se hablo de las tareas para el sprint 02 asignando a cada integrante su parte a desarrollar y mejorar el tiempo en realizar las tareas para su revision pronta.
+* Script de la base de datos: Julián
+
+* Funcionalidad con JS para cada página: Todos
