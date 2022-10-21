@@ -9,7 +9,6 @@ Se reflexionó de manera grupal sobre el sprint 1 llegando a la conclusión de q
 Se resolvió dividir las tareas que hay que realizar para el sprint 2 de la siguiente forma:
 
 * Funcionalidad con JavaScript en formularios (validación): Oliverio y Adrián
-Gastón, hacer el updeate y join.
 
 * Modelo de Casos de Uso: Juan
 
