@@ -19,3 +19,34 @@ Se resolvió dividir las tareas que hay que realizar para el sprint 2 de la sigu
 * Script de la base de datos: Julián
 
 * Funcionalidad con JS para cada página: Todos
+
+## Sprint Weekly Meeting 26/10/2022 21:00-21:45
+
+Se realizó una puesta en común sobre los avances de cada miembro del equipo. Se plantearon las siguientes inquietudes, que serán llevadas a consulta con los profesores:
+
+* averiguar si modelo de caso de usos y crud son lo mismo, ya que en la consiga figura: Modelo de Caso de Uso de cada modularización.(mínimo 1 CRUD (Python) y listado de movimientos/historial, por ejemplo)
+
+* averiguar que sería listado de movimientos e historial
+
+* averiguar que seria modelo de casos de uso de cada modularizacion
+
+Con respecto a las tareas de cada uno de los miembros el estado actual es:
+
+*  Funcionalidad con JavaScript en formularios (validación): En proceso. Lista la validacion con JavaScript de los formularios de cliente y el formulario de la pagina principal (index). Resta realizar el formulario de profesional.
+
+*  Sitio en WordPress: 
+    - Silvia posee servidores Wordpress disponibles. Se utilizará uno de esos para alojar la pagina en Wordpress. 
+    - Se creara un usuario de administrador para cada miembro del equipo, y cada uno de ellos realizará una entrada 
+      en la sección quienes somos describiendo brevemente su perfil. 
+    - Silvia va a comprar el nombre de dominio
+
+* Consultas Insert - Select - Update - JOIN: Se resolvió que Juan se sumará con Anibal para realizar esta tarea
+
+* Diagrama casos de uso: En proceso. Se realizaron algunas modificaciones durante la puesta en comun
+
+* Resta realizar el video de la pagina
+
+* Se acordó que cada miembro trabajará en su respectiva rama. Luego se incorporaran los cambios a la rama developer para realizar el testing y corregir errores, y finalmente se hará el merge a la rama main cuando esté finalizado el proyecto
+
+* Para el siguiente weekly meeting (del día 2/11) se espera que hayan avances significativos en todas las areas de trabajo. Se espera tambien tener todo el proyecto finalizado para el meeting del 9/11
+
