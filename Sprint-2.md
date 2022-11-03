@@ -50,3 +50,13 @@ Con respecto a las tareas de cada uno de los miembros el estado actual es:
 
 * Para el siguiente weekly meeting (del día 2/11) se espera que hayan avances significativos en todas las areas de trabajo. Se espera tambien tener todo el proyecto finalizado para el meeting del 9/11
 
+## Sprint Weekly Meeting 2/11/2022 21:00-21:45
+
+* El sitio en Wordpress está Online y funcionando. Se testeó que todos los miembros del equipo tengan acceso. Resta incluir las entradas de cada miembro del grupo
+* El diagrama de casos de uso se encuentra completo. Se planteó como de utilidad ver la clase del del 31/10 del modulo full stack.
+* Los formularios con validacion en JS estan casi listos. Resta resolver un par de errores
+* Queda realizar un video presentando la pagina. Se establecerá un dia y un horario en que todos los miembros puedan sumarse para hacer el video, durante la semana final del corriente Sprint.
+
+
+
+
