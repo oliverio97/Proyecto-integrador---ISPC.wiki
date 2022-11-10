@@ -58,5 +58,14 @@ Con respecto a las tareas de cada uno de los miembros el estado actual es:
 * Queda realizar un video presentando la pagina. Se establecerá un dia y un horario en que todos los miembros puedan sumarse para hacer el video, durante la semana final del corriente Sprint.
 
 
+## Sprint Weekly Meeting 9/11/2022 21:00-21:45
 
+*El sitio Wordpress quedó finalizado. Queda unificar las secciones de inicio y presentacion. Tambien incluir los links al repositorio grupal y a la Github page. E incluir una breve descripcion del proyecto en el inicio.
+* Front-end: El formulario de registro como cliente arroja error en la parte de expresiones regulares. Un formulario tiene los alert y el otro no. Se resolvió que cada formulario va a tener un estilo distinto para evidenciar los distintos estilos de cada uno. 
+* Back end: - El script de la base de datos ya fue finalizado y subido
+            - EL CRUD está finalizado y subido en la rama de Juan. Se resolvio unificar todas las consultas en un 
+            solo archivo
+            - Modelos de casos de uso: finalizado 
+* Video con las funcionalidades: Se resolvió de hacerlo el sabado 12/11 a las 12hs del mediodía. Investigar herramientas para grabacion de pantalla. Se encarga Maxi de la grabacion. 
 
+* El documento IEE-830 fue actualizado para cumplir con los requerimentos del sprint 2
